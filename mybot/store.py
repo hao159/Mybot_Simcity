@@ -474,7 +474,8 @@ class Store:
         safe = re.sub(r"[^A-Za-z0-9_-]+", "_", tag)[:60] or "debug"
         folder = self.root / "debug"
         with self._lock:
-            name = f"{datetime.now():%Y%m%d-%H%M%S-%f}_{safe}.png"
+            while (folder / (name := f"{datetime.now():%Y%m%d-%H%M%S-%f}_{safe}.png")).exists():
+                time.sleep(0.001)  # two pictures within one tick of the clock
             (folder / name).write_bytes(png.tobytes())
             self._prune_debug()
         return name
