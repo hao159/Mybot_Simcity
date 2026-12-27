@@ -6,6 +6,7 @@ import json
 import os
 import re
 import shutil
+import ssl
 import subprocess
 import sys
 import threading
@@ -13,6 +14,8 @@ import urllib.request
 import zipfile
 from pathlib import Path
 from typing import Any, Callable
+
+import truststore
 
 from .contracts import RunState
 from .version import REPO, VERSION
@@ -33,7 +36,9 @@ def number(text: str) -> tuple[int, ...]:
 
 
 def _open(url: str):
-    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "MyBot"}), timeout=30)
+    # Windows itself checks the certificate: Python's own check stumbles over expired ones in the Windows store.
+    trust = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "MyBot"}), timeout=30, context=trust)
 
 
 class Updater:
