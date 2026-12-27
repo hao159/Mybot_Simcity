@@ -1,0 +1,2742 @@
+{
+  "elements": {
+    "battle_button": {
+      "file": "battle_button.png",
+      "roi": [
+        38,
+        826,
+        138,
+        60
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "home_1.png"
+    },
+    "build_button": {
+      "file": "build_button.png",
+      "roi": [
+        1428,
+        723,
+        134,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "home_1.png"
+    },
+    "side_menu_events": {
+      "file": "side_menu_events.png",
+      "roi": [
+        351,
+        810,
+        88,
+        66
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "home_2.png"
+    },
+    "hud_gold": {
+      "file": "hud_gold.png",
+      "roi": [
+        1525,
+        16,
+        62,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "home_1.png"
+    },
+    "hud_elixir": {
+      "file": "hud_elixir.png",
+      "roi": [
+        1527,
+        80,
+        60,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "home_1.png"
+    },
+    "hud_dark": {
+      "file": "hud_dark.png",
+      "roi": [
+        1527,
+        142,
+        60,
+        62
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "home_1.png"
+    },
+    "multiplayer_tab": {
+      "file": "multiplayer_tab.png",
+      "roi": [
+        8,
+        38,
+        284,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_menu_1.png"
+    },
+    "practice_tab": {
+      "file": "practice_tab.png",
+      "roi": [
+        738,
+        44,
+        162,
+        58
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_menu_1.png"
+    },
+    "find_match_button": {
+      "file": "find_match_button.png",
+      "roi": [
+        68,
+        610,
+        354,
+        64
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_menu_1.png"
+    },
+    "edit_army_button": {
+      "file": "edit_army_button.png",
+      "roi": [
+        30,
+        808,
+        190,
+        80
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_menu_1.png"
+    },
+    "army_my_army_tab": {
+      "file": "army_my_army_tab.png",
+      "roi": [
+        238,
+        60,
+        174,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "army_close": {
+      "file": "army_close.png",
+      "roi": [
+        1510,
+        48,
+        74,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "army_request_button_active": {
+      "file": "army_request_button_active.png",
+      "roi": [
+        1428,
+        684,
+        136,
+        76
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "request_troops.png"
+    },
+    "army_battle_button": {
+      "file": "army_battle_button.png",
+      "roi": [
+        1258,
+        770,
+        284,
+        66
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "army_attack_button": {
+      "file": "army_attack_button.png",
+      "roi": [
+        1258,
+        768,
+        284,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_attack_1.png"
+    },
+    "e_dragon": {
+      "file": "e_dragon.png",
+      "roi": [
+        690,
+        235,
+        880,
+        140
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "balloon": {
+      "file": "balloon.png",
+      "roi": [
+        690,
+        235,
+        880,
+        140
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "dragon": {
+      "file": "dragon.png",
+      "roi": [
+        690,
+        235,
+        880,
+        140
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "request_troops.png"
+    },
+    "rage": {
+      "file": "rage.png",
+      "roi": [
+        690,
+        460,
+        555,
+        135
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "freeze": {
+      "file": "freeze.png",
+      "roi": [
+        690,
+        460,
+        555,
+        135
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_1.png"
+    },
+    "window_close": {
+      "file": "window_close.png",
+      "roi": [
+        1250,
+        25,
+        335,
+        135
+      ],
+      "threshold": 0.72,
+      "verified": true,
+      "source": "events_1.png"
+    },
+    "events_title": {
+      "file": "events_title.png",
+      "roi": [
+        703,
+        32,
+        196,
+        66
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "events_1.png"
+    },
+    "events_frame_bottom": {
+      "file": "events_frame_bottom.png",
+      "roi": [
+        250,
+        837,
+        224,
+        42
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "events_1.png"
+    },
+    "profile_tab_active": {
+      "file": "profile_tab_active.png",
+      "roi": [
+        172,
+        36,
+        198,
+        94
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "profile_1.png"
+    },
+    "profile_frame_bottom": {
+      "file": "profile_frame_bottom.png",
+      "roi": [
+        156,
+        844,
+        324,
+        48
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "profile_1.png"
+    },
+    "settings_tab_active": {
+      "file": "settings_tab_active.png",
+      "roi": [
+        1168,
+        36,
+        196,
+        90
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "settings_1.png"
+    },
+    "supercell_id_logo": {
+      "file": "supercell_id_logo.png",
+      "roi": [
+        276,
+        128,
+        286,
+        86
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "settings_1.png"
+    },
+    "settings_switch_button": {
+      "file": "settings_switch_button.png",
+      "roi": [
+        1012,
+        130,
+        86,
+        82
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "settings_1.png"
+    },
+    "settings_more_button": {
+      "file": "settings_more_button.png",
+      "roi": [
+        678,
+        760,
+        254,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "settings_1.png"
+    },
+    "exit_title": {
+      "file": "exit_title.png",
+      "roi": [
+        628,
+        232,
+        348,
+        72
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "exit_dialog_1.png"
+    },
+    "exit_cancel": {
+      "file": "exit_cancel.png",
+      "roi": [
+        472,
+        518,
+        304,
+        124
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "exit_dialog_1.png"
+    },
+    "exit_okay": {
+      "file": "exit_okay.png",
+      "roi": [
+        824,
+        518,
+        300,
+        124
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "exit_dialog_1.png"
+    },
+    "scout_next": {
+      "file": "scout_next.png",
+      "roi": [
+        1424,
+        586,
+        140,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "scout_end_battle": {
+      "file": "scout_end_battle.png",
+      "roi": [
+        22,
+        640,
+        188,
+        64
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "battle_starts_in": {
+      "file": "battle_starts_in.png",
+      "roi": [
+        700,
+        10,
+        200,
+        42
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "battle_ends_in": {
+      "file": "battle_ends_in.png",
+      "roi": [
+        712,
+        10,
+        174,
+        42
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "battle_1.png"
+    },
+    "loot_gold": {
+      "file": "loot_gold.png",
+      "roi": [
+        26,
+        100,
+        64,
+        66
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "loot_elixir": {
+      "file": "loot_elixir.png",
+      "roi": [
+        28,
+        154,
+        58,
+        62
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "loot_dark": {
+      "file": "loot_dark.png",
+      "roi": [
+        28,
+        202,
+        58,
+        62
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "battle_surrender": {
+      "file": "battle_surrender.png",
+      "roi": [
+        22,
+        638,
+        188,
+        64
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_1.png"
+    },
+    "searching_text": {
+      "file": "searching_text.png",
+      "roi": [
+        810,
+        460,
+        278,
+        62
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "searching_1.png"
+    },
+    "searching_return_home": {
+      "file": "searching_return_home.png",
+      "roi": [
+        18,
+        714,
+        174,
+        170
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "searching_1.png"
+    },
+    "card_edrag": {
+      "file": "card_edrag.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_balloon": {
+      "file": "card_balloon.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_siege": {
+      "file": "card_siege.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.93,
+      "verified": true,
+      "source": "battle_1.png"
+    },
+    "card_queen": {
+      "file": "card_queen.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_rc": {
+      "file": "card_rc.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_prince": {
+      "file": "card_prince.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_warden": {
+      "file": "card_warden.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_rage": {
+      "file": "card_rage.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "scout_1.png"
+    },
+    "card_freeze": {
+      "file": "card_freeze.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_dragon_1.png"
+    },
+    "card_dragon": {
+      "file": "card_dragon.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "scout.png"
+    },
+    "card_duke": {
+      "file": "card_duke.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_duke_1.png"
+    },
+    "card_king": {
+      "file": "card_king.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "scout.png"
+    },
+    "return_home": {
+      "file": "return_home.png",
+      "roi": [
+        728,
+        733,
+        148,
+        79
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_end_3.png"
+    },
+    "capital_return_home": {
+      "file": "capital_return_home.png",
+      "roi": [
+        18,
+        714,
+        166,
+        164
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase3_pre.png"
+    },
+    "capital_raid_map": {
+      "file": "capital_raid_map.png",
+      "roi": [
+        1438,
+        723,
+        124,
+        149
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase3_pre.png"
+    },
+    "capital_title": {
+      "file": "capital_title.png",
+      "roi": [
+        732,
+        32,
+        204,
+        58
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase3_pre.png"
+    },
+    "raid_map_button": {
+      "file": "raid_map_button.png",
+      "roi": [
+        18,
+        723,
+        158,
+        154
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_village_Golem_Quarry.png"
+    },
+    "raid_info_button": {
+      "file": "raid_info_button.png",
+      "roi": [
+        1438,
+        716,
+        124,
+        154
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_village_Golem_Quarry.png"
+    },
+    "raid_weekend": {
+      "file": "raid_weekend.png",
+      "roi": [
+        1322,
+        32,
+        270,
+        58
+      ],
+      "threshold": 0.8,
+      "verified": false,
+      "source": "cc_village_Golem_Quarry.png"
+    },
+    "raid_attack_button": {
+      "file": "raid_attack_button.png",
+      "roi": [
+        866,
+        756,
+        156,
+        80
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_village_Golem_Quarry.png"
+    },
+    "raid_army_title": {
+      "file": "raid_army_title.png",
+      "roi": [
+        628,
+        96,
+        348,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase4_army.png"
+    },
+    "raid_army_attack": {
+      "file": "raid_army_attack.png",
+      "roi": [
+        1202,
+        476,
+        236,
+        74
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase4_army.png"
+    },
+    "raid_surrender": {
+      "file": "raid_surrender.png",
+      "roi": [
+        18,
+        636,
+        194,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": false,
+      "source": "cc_phase4_field.png"
+    },
+    "raid_gold_icon": {
+      "file": "raid_gold_icon.png",
+      "roi": [
+        1514,
+        22,
+        64,
+        62
+      ],
+      "threshold": 0.8,
+      "verified": false,
+      "source": "cc_phase4_field.png"
+    },
+    "switch_id_logo": {
+      "file": "switch_id_logo.png",
+      "roi": [
+        186,
+        402,
+        350,
+        98
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "screen.png"
+    },
+    "switch_id_title": {
+      "file": "switch_id_title.png",
+      "roi": [
+        1084,
+        52,
+        168,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "screen.png"
+    },
+    "claim_reward": {
+      "file": "claim_reward.png",
+      "roi": [
+        658,
+        730,
+        278,
+        88
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_end_1.png"
+    },
+    "result_damage": {
+      "file": "result_damage.png",
+      "roi": [
+        727,
+        90,
+        150,
+        50
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "battle_end_1.png"
+    },
+    "result_gold": {
+      "file": "result_gold.png",
+      "roi": [
+        836,
+        380,
+        70,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "battle_end_1.png"
+    },
+    "result_elixir": {
+      "file": "result_elixir.png",
+      "roi": [
+        840,
+        444,
+        62,
+        66
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "battle_end_1.png"
+    },
+    "result_dark": {
+      "file": "result_dark.png",
+      "roi": [
+        840,
+        502,
+        62,
+        66
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "battle_end_1.png"
+    },
+    "rate_title": {
+      "file": "rate_title.png",
+      "roi": [
+        418,
+        330,
+        364,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "rate_popup_1.png"
+    },
+    "rate_later": {
+      "file": "rate_later.png",
+      "roi": [
+        418,
+        520,
+        110,
+        50
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "rate_popup_1.png"
+    },
+    "rate_review": {
+      "file": "rate_review.png",
+      "roi": [
+        1056,
+        520,
+        124,
+        50
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "rate_popup_1.png"
+    },
+    "chest_hammers": {
+      "file": "chest_hammers.png",
+      "roi": [
+        638,
+        712,
+        310,
+        82
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "chest_1.png"
+    },
+    "chest_pedestal": {
+      "file": "chest_pedestal.png",
+      "roi": [
+        518,
+        728,
+        114,
+        98
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "chest_1.png"
+    },
+    "reward_continue": {
+      "file": "reward_continue.png",
+      "roi": [
+        684,
+        742,
+        254,
+        98
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "chest_reward_1.png"
+    },
+    "army_tab_dimmed": {
+      "file": "army_tab_dimmed.png",
+      "roi": [
+        238,
+        60,
+        174,
+        62
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_recipes_menu_1.png"
+    },
+    "recipes_menu_arrow": {
+      "file": "recipes_menu_arrow.png",
+      "roi": [
+        926,
+        92,
+        80,
+        56
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "army_recipes_menu_1.png"
+    },
+    "remove_title": {
+      "file": "remove_title.png",
+      "roi": [
+        560,
+        230,
+        480,
+        90
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "remove_dialog_2.png"
+    },
+    "picker_frame_left": {
+      "file": "picker_frame_left.png",
+      "roi": [
+        0,
+        476,
+        32,
+        408
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "picker_frame_right": {
+      "file": "picker_frame_right.png",
+      "roi": [
+        1576,
+        476,
+        24,
+        408
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "upgrade_list_title": {
+      "file": "upgrade_list_title.png",
+      "roi": [
+        1272,
+        4,
+        228,
+        54
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "upgrade_list_1.png"
+    },
+    "upgrade_list_close": {
+      "file": "upgrade_list_close.png",
+      "roi": [
+        1544,
+        0,
+        56,
+        58
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "upgrade_list_1.png"
+    },
+    "upgrade_list_tabs": {
+      "file": "upgrade_list_tabs.png",
+      "roi": [
+        1392,
+        810,
+        86,
+        74
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "upgrade_list_1.png"
+    },
+    "bubble_gold": {
+      "file": "bubble_gold.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "home_zoom_1.png"
+    },
+    "bubble_elixir": {
+      "file": "bubble_elixir.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "home_zoom_1.png"
+    },
+    "bubble_dark": {
+      "file": "bubble_dark.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "home_zoom_1.png"
+    },
+    "remove_okay": {
+      "file": "remove_okay.png",
+      "roi": [
+        824,
+        518,
+        300,
+        124
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "remove_dialog_1.png"
+    },
+    "pick_dragon": {
+      "file": "pick_dragon.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_edrag": {
+      "file": "pick_edrag.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_balloon": {
+      "file": "pick_balloon.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "pick_rage": {
+      "file": "pick_rage.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_freeze": {
+      "file": "pick_freeze.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_slammer": {
+      "file": "pick_slammer.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "siege_picker_1.png"
+    },
+    "raid_army_close": {
+      "file": "clan/raid_army_close.png",
+      "roi": [
+        1340,
+        70,
+        150,
+        130
+      ],
+      "threshold": 0.85,
+      "verified": false
+    },
+    "gift_scissors": {
+      "file": "gift_scissors.png",
+      "roi": [
+        1278,
+        433,
+        184,
+        119
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_1.png"
+    },
+    "gift_pancakes": {
+      "file": "gift_pancakes.png",
+      "roi": [
+        63,
+        483,
+        249,
+        174
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_1.png"
+    },
+    "gift_continue": {
+      "file": "gift_continue.png",
+      "roi": [
+        678,
+        733,
+        214,
+        69
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_reward_1.png"
+    },
+    "gift_reward_board": {
+      "file": "gift_reward_board.png",
+      "roi": [
+        418,
+        493,
+        184,
+        134
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_reward_1.png"
+    },
+    "gift_reward_wall": {
+      "file": "gift_reward_wall.png",
+      "roi": [
+        1238,
+        48,
+        224,
+        154
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_reward_1.png"
+    },
+    "star_bonus_title": {
+      "file": "star_bonus_title.png",
+      "roi": [
+        506,
+        150,
+        590,
+        72
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "star_bonus_1.png"
+    },
+    "star_bonus_claim": {
+      "file": "star_bonus_claim.png",
+      "roi": [
+        772,
+        676,
+        112,
+        58
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "star_bonus_1.png"
+    },
+    "gift_bowl": {
+      "file": "gift_bowl.png",
+      "roi": [
+        1353,
+        350,
+        234,
+        104
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "gift_1.png"
+    },
+    "season_close": {
+      "file": "season_close.png",
+      "roi": [
+        1502,
+        28,
+        76,
+        76
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "season_2.png"
+    },
+    "season_claim": {
+      "file": "season_claim.png",
+      "roi": [
+        410,
+        520,
+        1180,
+        62
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "season_2.png"
+    },
+    "season_prev": {
+      "file": "season_prev.png",
+      "roi": [
+        440,
+        330,
+        100,
+        96
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "season_2.png"
+    },
+    "end_battle_okay": {
+      "file": "end_battle_okay.png",
+      "roi": [
+        868,
+        525,
+        212,
+        110
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "popup_end_battle_1.png"
+    },
+    "card_sneaky": {
+      "file": "card_sneaky.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "card_jump": {
+      "file": "card_jump.png",
+      "roi": [
+        60,
+        735,
+        1480,
+        160
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "pick_sneaky": {
+      "file": "pick_sneaky.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "pick_goblin": {
+      "file": "pick_goblin.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "pick_jump": {
+      "file": "pick_jump.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "sneaky": {
+      "file": "sneaky.png",
+      "roi": [
+        690,
+        235,
+        880,
+        140
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "jump": {
+      "file": "jump.png",
+      "roi": [
+        690,
+        460,
+        555,
+        135
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "super_barrel": {
+      "file": "super_barrel.png",
+      "roi": [
+        60,
+        60,
+        1260,
+        560
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "super_sneaky": {
+      "file": "super_sneaky.png",
+      "roi": [
+        190,
+        320,
+        1220,
+        540
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "super_activate_dark": {
+      "file": "super_activate_dark.png",
+      "roi": [
+        985,
+        725,
+        275,
+        125
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "super_confirm_dark": {
+      "file": "super_confirm_dark.png",
+      "roi": [
+        630,
+        595,
+        320,
+        155
+      ],
+      "threshold": 0.9,
+      "verified": true
+    },
+    "bb_axes": {
+      "file": "bb_axes.png",
+      "roi": [
+        48,
+        733,
+        116,
+        104
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "builder_home_1.png"
+    },
+    "bb_hud_gold": {
+      "file": "bb_hud_gold.png",
+      "roi": [
+        1528,
+        18,
+        60,
+        60
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "builder_home_1.png"
+    },
+    "bb_start_title": {
+      "file": "bb_start_title.png",
+      "roi": [
+        638,
+        138,
+        364,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "builder_menu_1.png"
+    },
+    "bb_find_now": {
+      "file": "bb_find_now.png",
+      "roi": [
+        1074,
+        556,
+        228,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "builder_menu_1.png"
+    },
+    "bb_searching": {
+      "file": "bb_searching.png",
+      "roi": [
+        512,
+        514,
+        574,
+        66
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_searching_1.png"
+    },
+    "bb_search_cancel": {
+      "file": "bb_search_cancel.png",
+      "roi": [
+        738,
+        756,
+        124,
+        54
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "builder_searching_1.png"
+    },
+    "bb_defender": {
+      "file": "bb_defender.png",
+      "roi": [
+        74,
+        10,
+        120,
+        40
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "builder_battle_1.png"
+    },
+    "bb_attacker": {
+      "file": "bb_attacker.png",
+      "roi": [
+        1406,
+        10,
+        122,
+        40
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "builder_battle_1.png"
+    },
+    "bb_total_damage": {
+      "file": "bb_total_damage.png",
+      "roi": [
+        684,
+        320,
+        234,
+        52
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "builder_end_1.png"
+    },
+    "bb_return_home": {
+      "file": "bb_return_home.png",
+      "roi": [
+        734,
+        718,
+        130,
+        78
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "builder_end_1.png"
+    },
+    "bb_bonus_text": {
+      "file": "bb_bonus_text.png",
+      "roi": [
+        616,
+        470,
+        368,
+        54
+      ],
+      "threshold": 0.8,
+      "verified": true,
+      "source": "builder_bonus_1.png"
+    },
+    "bb_bonus_okay": {
+      "file": "bb_bonus_okay.png",
+      "roi": [
+        738,
+        668,
+        122,
+        62
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "builder_bonus_1.png"
+    },
+    "cart_title": {
+      "file": "cart_title.png",
+      "roi": [
+        670,
+        66,
+        264,
+        60
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "elixir_cart_1.png"
+    },
+    "cart_close": {
+      "file": "cart_close.png",
+      "roi": [
+        1310,
+        60,
+        60,
+        60
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "elixir_cart_1.png"
+    },
+    "cart_collect": {
+      "file": "cart_collect.png",
+      "roi": [
+        1076,
+        724,
+        204,
+        68
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "elixir_cart_1.png"
+    },
+    "boost_title": {
+      "file": "boost_title.png",
+      "roi": [
+        644,
+        186,
+        296,
+        66
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "free_boost_1.png"
+    },
+    "boost_confirm": {
+      "file": "boost_confirm.png",
+      "roi": [
+        714,
+        568,
+        180,
+        72
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "free_boost_1.png"
+    },
+    "boost_free": {
+      "file": "boost_free.png",
+      "roi": [
+        460,
+        690,
+        700,
+        90
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_5.png"
+    },
+    "bb_bubble_gold": {
+      "file": "bb_bubble_gold.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_2.png"
+    },
+    "bb_bubble_elixir": {
+      "file": "bb_bubble_elixir.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_2.png"
+    },
+    "bb_bubble_gem": {
+      "file": "bb_bubble_gem.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_2.png"
+    },
+    "bb_bubble_clock": {
+      "file": "bb_bubble_clock.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        780
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_2.png"
+    },
+    "boat": {
+      "file": "boat.png",
+      "roi": [
+        150,
+        0,
+        1270,
+        785
+      ],
+      "threshold": 0.75,
+      "verified": true,
+      "source": "home_boat_1.png"
+    },
+    "boat_builder": {
+      "file": "boat_builder.png",
+      "roi": [
+        900,
+        60,
+        560,
+        480
+      ],
+      "threshold": 0.85,
+      "verified": true,
+      "source": "builder_home_6.png"
+    },
+    "pick_barbarian": {
+      "file": "pick_barbarian.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "pick_giant": {
+      "file": "pick_giant.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "pick_wall_breaker": {
+      "file": "pick_wall_breaker.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "pick_archer": {
+      "file": "pick_archer.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_1.png"
+    },
+    "pick_wizard": {
+      "file": "pick_wizard.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_baby_dragon": {
+      "file": "pick_baby_dragon.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_dragon_rider": {
+      "file": "pick_dragon_rider.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_root_rider": {
+      "file": "pick_root_rider.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_minion": {
+      "file": "pick_minion.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_valkyrie": {
+      "file": "pick_valkyrie.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_healer": {
+      "file": "pick_healer.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_pekka": {
+      "file": "pick_pekka.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_miner": {
+      "file": "pick_miner.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_yeti": {
+      "file": "pick_yeti.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_electro_titan": {
+      "file": "pick_electro_titan.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_thrower": {
+      "file": "pick_thrower.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_hog_rider": {
+      "file": "pick_hog_rider.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_golem": {
+      "file": "pick_golem.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_2.png"
+    },
+    "pick_witch": {
+      "file": "pick_witch.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_bowler": {
+      "file": "pick_bowler.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_headhunter": {
+      "file": "pick_headhunter.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_druid": {
+      "file": "pick_druid.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_lava_hound": {
+      "file": "pick_lava_hound.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_ice_golem": {
+      "file": "pick_ice_golem.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_apprentice_warden": {
+      "file": "pick_apprentice_warden.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "troop_picker_super_1.png"
+    },
+    "pick_lightning": {
+      "file": "pick_lightning.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_invisibility": {
+      "file": "pick_invisibility.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_heal": {
+      "file": "pick_heal.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_clone": {
+      "file": "pick_clone.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_recall": {
+      "file": "pick_recall.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_poison": {
+      "file": "pick_poison.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_haste": {
+      "file": "pick_haste.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_bat": {
+      "file": "pick_bat.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_earthquake": {
+      "file": "pick_earthquake.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_skeleton": {
+      "file": "pick_skeleton.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "pick_overgrowth": {
+      "file": "pick_overgrowth.png",
+      "roi": [
+        0,
+        470,
+        1600,
+        430
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "spell_picker_1.png"
+    },
+    "games_title": {
+      "file": "games_title.png",
+      "roi": [
+        215,
+        30,
+        200,
+        100
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "clan_games_1.png"
+    },
+    "games_tab": {
+      "file": "games_tab.png",
+      "roi": [
+        530,
+        25,
+        190,
+        65
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "clan_games_1.png"
+    },
+    "games_close": {
+      "file": "games_close.png",
+      "roi": [
+        1376,
+        18,
+        86,
+        86
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "clan_games_1.png"
+    },
+    "games_start": {
+      "file": "games_start.png",
+      "roi": [
+        480,
+        330,
+        760,
+        330
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "clan_games_2.png"
+    },
+    "games_trash": {
+      "file": "games_trash.png",
+      "roi": [
+        480,
+        330,
+        760,
+        330
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "clan_games_4.png"
+    },
+    "event_open": {
+      "file": "event_open.png",
+      "roi": [
+        1070,
+        110,
+        240,
+        740
+      ],
+      "threshold": 0.88,
+      "verified": true,
+      "source": "events_games_1.png"
+    },
+    "lost_title": {
+      "file": "lost_title.png",
+      "roi": [
+        410,
+        324,
+        320,
+        80
+      ],
+      "threshold": 0.75,
+      "verified": true,
+      "source": "connection_lost_1.png"
+    },
+    "lost_retry": {
+      "file": "lost_retry.png",
+      "roi": [
+        410,
+        512,
+        180,
+        68
+      ],
+      "threshold": 0.75,
+      "verified": true,
+      "source": "connection_lost_1.png"
+    },
+    "welcome_title": {
+      "file": "welcome_title.png",
+      "roi": [
+        508,
+        54,
+        586,
+        130
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "welcome_back_1.png"
+    },
+    "welcome_okay": {
+      "file": "welcome_okay.png",
+      "roi": [
+        700,
+        640,
+        240,
+        220
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "welcome_back_1.png"
+    },
+    "season_pass": {
+      "file": "season_pass.png",
+      "roi": [
+        686,
+        28,
+        154,
+        70
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "season_5.png"
+    },
+    "season_hoggy": {
+      "file": "season_hoggy.png",
+      "roi": [
+        1328,
+        26,
+        120,
+        72
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "season_5.png"
+    },
+    "storage_title": {
+      "file": "storage_title.png",
+      "roi": [
+        622,
+        108,
+        356,
+        84
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "storage_full_1.png"
+    },
+    "storage_close": {
+      "file": "storage_close.png",
+      "roi": [
+        1202,
+        98,
+        92,
+        92
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "storage_full_1.png"
+    },
+    "reward_pole": {
+      "file": "reward_pole.png",
+      "roi": [
+        1315,
+        19,
+        120,
+        116
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "chest_reward_9.png"
+    },
+    "chest_pole": {
+      "file": "chest_pole.png",
+      "roi": [
+        1135,
+        37,
+        100,
+        140
+      ],
+      "threshold": 0.9,
+      "verified": true,
+      "source": "chest_4.png"
+    },
+    "idle_title": {
+      "file": "idle_title.png",
+      "roi": [
+        411,
+        326,
+        290,
+        76
+      ],
+      "threshold": 0.75,
+      "verified": true,
+      "source": "idle_out_1.png"
+    },
+    "idle_reload": {
+      "file": "idle_reload.png",
+      "roi": [
+        411,
+        510,
+        224,
+        70
+      ],
+      "threshold": 0.75,
+      "verified": true,
+      "source": "idle_out_1.png"
+    }
+  },
+  "screens": {
+    "home": {
+      "all": [
+        "battle_button",
+        "build_button",
+        "hud_gold"
+      ],
+      "any": [],
+      "none": []
+    },
+    "battle_menu": {
+      "all": [
+        "multiplayer_tab",
+        "practice_tab",
+        "find_match_button",
+        "edit_army_button"
+      ],
+      "any": [],
+      "none": []
+    },
+    "army": {
+      "all": [
+        "army_my_army_tab",
+        "army_close"
+      ],
+      "any": [
+        "army_battle_button",
+        "army_attack_button"
+      ],
+      "none": []
+    },
+    "events": {
+      "all": [
+        "events_title",
+        "window_close",
+        "events_frame_bottom"
+      ],
+      "any": [],
+      "none": []
+    },
+    "profile": {
+      "all": [
+        "profile_tab_active",
+        "window_close",
+        "profile_frame_bottom"
+      ],
+      "any": [],
+      "none": [
+        "settings_tab_active"
+      ]
+    },
+    "settings": {
+      "all": [
+        "settings_tab_active",
+        "supercell_id_logo",
+        "window_close",
+        "settings_more_button"
+      ],
+      "any": [],
+      "none": []
+    },
+    "exit_dialog": {
+      "all": [
+        "exit_title",
+        "exit_cancel",
+        "exit_okay"
+      ],
+      "any": [],
+      "none": []
+    },
+    "scout": {
+      "all": [
+        "scout_next",
+        "scout_end_battle",
+        "battle_starts_in"
+      ],
+      "any": [],
+      "none": []
+    },
+    "battle": {
+      "all": [
+        "battle_ends_in",
+        "hud_gold"
+      ],
+      "any": [
+        "battle_surrender",
+        "scout_end_battle"
+      ],
+      "none": [
+        "scout_next"
+      ]
+    },
+    "battle_end": {
+      "all": [
+        "result_damage"
+      ],
+      "any": [
+        "claim_reward",
+        "return_home"
+      ],
+      "none": []
+    },
+    "rate_popup": {
+      "all": [
+        "rate_title",
+        "rate_later",
+        "rate_review"
+      ],
+      "any": [],
+      "none": []
+    },
+    "chest": {
+      "all": [
+        "chest_hammers",
+        "chest_pedestal",
+        "chest_pole"
+      ],
+      "any": [],
+      "none": []
+    },
+    "chest_reward": {
+      "all": [
+        "reward_continue",
+        "reward_pole"
+      ],
+      "any": [],
+      "none": []
+    },
+    "remove_dialog": {
+      "all": [
+        "remove_title",
+        "exit_cancel",
+        "remove_okay"
+      ],
+      "any": [],
+      "none": []
+    },
+    "recipes_menu": {
+      "all": [
+        "army_tab_dimmed",
+        "recipes_menu_arrow"
+      ],
+      "any": [],
+      "none": []
+    },
+    "picker": {
+      "all": [
+        "picker_frame_left",
+        "picker_frame_right"
+      ],
+      "any": [],
+      "none": []
+    },
+    "upgrade_list": {
+      "all": [
+        "upgrade_list_title",
+        "upgrade_list_close",
+        "upgrade_list_tabs"
+      ],
+      "any": [],
+      "none": []
+    },
+    "searching": {
+      "all": [
+        "searching_text",
+        "searching_return_home"
+      ],
+      "any": [],
+      "none": []
+    },
+    "switch_id": {
+      "all": [
+        "switch_id_logo",
+        "switch_id_title"
+      ],
+      "any": [],
+      "none": []
+    },
+    "capital_map": {
+      "all": [
+        "capital_return_home",
+        "capital_raid_map",
+        "capital_title"
+      ],
+      "any": [],
+      "none": []
+    },
+    "raid_map": {
+      "all": [
+        "raid_map_button",
+        "raid_info_button",
+        "raid_weekend"
+      ],
+      "any": [],
+      "none": []
+    },
+    "raid_army": {
+      "all": [
+        "raid_army_title",
+        "raid_army_attack",
+        "raid_army_close"
+      ],
+      "any": [],
+      "none": []
+    },
+    "raid_field": {
+      "all": [
+        "raid_surrender",
+        "raid_gold_icon"
+      ],
+      "any": [
+        "battle_starts_in",
+        "battle_ends_in"
+      ],
+      "none": [
+        "hud_gold"
+      ]
+    },
+    "gift": {
+      "all": [
+        "gift_bowl",
+        "gift_scissors",
+        "gift_pancakes"
+      ],
+      "any": [],
+      "none": []
+    },
+    "gift_reward": {
+      "all": [
+        "gift_continue",
+        "gift_reward_board",
+        "gift_reward_wall"
+      ],
+      "any": [],
+      "none": []
+    },
+    "star_bonus": {
+      "all": [
+        "star_bonus_title",
+        "star_bonus_claim"
+      ],
+      "any": [],
+      "none": []
+    },
+    "season": {
+      "all": [
+        "season_close",
+        "season_pass",
+        "season_hoggy"
+      ],
+      "any": [],
+      "none": []
+    },
+    "builder_home": {
+      "all": [
+        "bb_axes",
+        "build_button",
+        "bb_hud_gold"
+      ],
+      "any": [],
+      "none": []
+    },
+    "builder_menu": {
+      "all": [
+        "bb_start_title",
+        "bb_find_now"
+      ],
+      "any": [],
+      "none": []
+    },
+    "builder_searching": {
+      "all": [
+        "bb_searching",
+        "bb_search_cancel"
+      ],
+      "any": [],
+      "none": []
+    },
+    "builder_battle": {
+      "all": [
+        "bb_defender",
+        "bb_attacker"
+      ],
+      "any": [
+        "battle_starts_in",
+        "battle_ends_in"
+      ],
+      "none": []
+    },
+    "builder_end": {
+      "all": [
+        "bb_total_damage",
+        "bb_return_home"
+      ],
+      "any": [],
+      "none": []
+    },
+    "builder_bonus": {
+      "all": [
+        "bb_bonus_text",
+        "bb_bonus_okay"
+      ],
+      "any": [],
+      "none": []
+    },
+    "elixir_cart": {
+      "all": [
+        "cart_title",
+        "cart_close"
+      ],
+      "any": [],
+      "none": []
+    },
+    "free_boost": {
+      "all": [
+        "boost_title",
+        "boost_confirm"
+      ],
+      "any": [],
+      "none": []
+    },
+    "clan_games": {
+      "all": [
+        "games_title",
+        "games_close"
+      ],
+      "any": [],
+      "none": []
+    },
+    "connection_lost": {
+      "all": [
+        "lost_title",
+        "lost_retry"
+      ],
+      "any": [],
+      "none": []
+    },
+    "welcome_back": {
+      "all": [
+        "welcome_title",
+        "welcome_okay"
+      ],
+      "any": [],
+      "none": []
+    },
+    "storage_full": {
+      "all": [
+        "storage_title",
+        "storage_close"
+      ],
+      "any": [],
+      "none": []
+    },
+    "idle_out": {
+      "all": [
+        "idle_title",
+        "idle_reload"
+      ],
+      "any": [],
+      "none": []
+    }
+  }
+}

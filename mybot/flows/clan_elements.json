@@ -1,0 +1,38 @@
+{
+ "elements": {
+  "capital_airship": {
+   "file": "clan/capital_airship.png",
+   "roi": [
+    150,
+    150,
+    1290,
+    560
+   ],
+   "threshold": 0.8,
+   "verified": false
+  },
+  "raid_army_close": {
+   "file": "clan/raid_army_close.png",
+   "roi": [
+    1340,
+    70,
+    150,
+    130
+   ],
+   "threshold": 0.85,
+   "verified": false
+  },
+  "raid_end_battle": {
+   "file": "clan/raid_end_battle.png",
+   "roi": [
+    10,
+    625,
+    215,
+    95
+   ],
+   "threshold": 0.85,
+   "verified": false
+  }
+ },
+ "screens": {}
+}

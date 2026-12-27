@@ -1,0 +1,61 @@
+# Every push is tested. When VERSION in mybot/version.py has no release yet, main is also packed and released.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+env:
+  PYTHONUTF8: "1"
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["tests/test_vision.py", "tests --ignore tests/test_vision.py"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m pytest -q -n auto ${{ matrix.part }}
+
+  release:
+    needs: test
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 30
+    concurrency: release
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: version
+        shell: bash
+        run: |
+          tag="v$(grep -oP '^VERSION = "\K[0-9]+\.[0-9]+\.[0-9]+(?=")' mybot/version.py)"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          if gh release view "$tag" > /dev/null 2>&1; then echo "new=no"; else echo "new=yes"; fi | tee -a "$GITHUB_OUTPUT"
+      - if: steps.version.outputs.new == 'yes'
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - if: steps.version.outputs.new == 'yes'
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .venv\Scripts\python.exe -m pip install -r requirements.txt
+          if ($LASTEXITCODE) { exit 1 }
+          ./tools/get_adb.ps1
+          ./build.ps1
+      - if: steps.version.outputs.new == 'yes'
+        shell: bash
+        run: gh release create "${{ steps.version.outputs.tag }}" dist/MyBot.zip --target "$GITHUB_SHA" --title "MyBot ${{ steps.version.outputs.tag }}" --generate-notes

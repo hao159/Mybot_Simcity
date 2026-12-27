@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyBot</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="side">
+  <div class="brand">
+    <strong><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#elixir"></use></svg>MyBot</strong>
+    <span id="mini-state" class="chip" data-state="idle">Đang tải</span>
+    <button id="mini-end" class="mini-end" type="button" hidden>Kết thúc</button>
+  </div>
+  <nav id="tabs" role="tablist" aria-label="Các mục">
+    <button role="tab" data-tab="overview"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#overview"></use></svg><span>Tổng quan</span></button>
+    <button role="tab" data-tab="general"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#general"></use></svg><span>Chung</span></button>
+    <button role="tab" data-tab="army"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#army"></use></svg><span>Quân đội</span></button>
+    <button role="tab" data-tab="villages"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#villages"></use></svg><span>Nhiều làng</span></button>
+    <button role="tab" data-tab="games"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#games"></use></svg><span>Clan Games</span></button>
+    <button role="tab" data-tab="capital"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#capital"></use></svg><span>Thủ phủ Clan</span></button>
+    <button role="tab" data-tab="stats"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#stats"></use></svg><span>Thống kê</span></button>
+    <button role="tab" data-tab="logs"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#logs"></use></svg><span>Nhật ký</span></button>
+    <button role="tab" data-tab="settings"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#settings"></use></svg><span>Cài đặt</span></button>
+  </nav>
+</header>
+
+<main>
+  <div id="offline" class="notice bad" role="alert" hidden>Mất kết nối với MyBot. Kiểm tra cửa sổ chạy bot; trang sẽ tự nối lại.</div>
+  <div id="update" class="notice update" role="status" hidden><span id="update-text"></span><button id="update-go" class="plain" type="button">Cập nhật</button></div>
+
+  <div id="strip" class="strip" role="region" aria-label="Thông số làng" hidden></div>
+
+  <div id="village-bar" class="village-bar" hidden>
+    <label for="village-pick">Đang sửa làng</label>
+    <select id="village-pick"></select>
+  </div>
+
+  <section id="tab-overview" role="tabpanel" aria-label="Tổng quan" hidden>
+    <div id="fleet" class="fleet" hidden>
+      <div id="rail" class="rail" role="group" aria-label="Chọn BlueStacks để xem"></div>
+      <div class="fleet-all"><button id="start-all" class="plain" type="button">Chạy tất cả</button><button id="end-all" class="plain" type="button">Dừng tất cả</button></div>
+    </div>
+    <p id="now" class="now" hidden><span id="now-flow" class="now-flow"></span><span id="now-text" class="now-text"></span><span id="now-where" class="now-where"></span></p>
+    <div class="command">
+      <div class="stage">
+        <div class="frame"><img id="shot" alt="Ảnh màn hình game vừa chụp" hidden><p id="shot-empty">Bấm “Chụp màn hình” để xem game đang ở đâu.</p></div>
+        <div class="stage-foot">
+          <p id="shot-caption" class="muted" aria-live="polite"></p>
+          <label class="check"><input id="shot-auto" type="checkbox"> Tự chụp mỗi 5 giây</label>
+          <button id="shot-now" class="plain" type="button"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#camera"></use></svg>Chụp màn hình</button>
+        </div>
+        <div class="tools" role="group" aria-label="Làm ngay một việc">
+          <button class="tile" type="button" data-action="collect_all"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#collect"></use></svg><span>Thu tất cả</span></button>
+          <button class="tile" type="button" data-action="collect_gold"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#gold"></use></svg><span>Thu vàng</span></button>
+          <button class="tile" type="button" data-action="collect_elixir"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#elixir"></use></svg><span>Thu dầu</span></button>
+          <button class="tile" type="button" data-action="collect_dark"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#dark"></use></svg><span>Thu dầu đen</span></button>
+          <button class="tile" type="button" data-action="rewards"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#gift"></use></svg><span>Nhận quà</span></button>
+          <button class="tile" type="button" data-action="army"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#army"></use></svg><span>Mua lính</span></button>
+          <button class="tile" type="button" data-action="walls"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#wall"></use></svg><span>Nâng tường</span></button>
+          <button class="tile" type="button" data-action="attack"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#play"></use></svg><span>Đánh 1 trận</span></button>
+          <button class="tile" type="button" data-action="builder"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#boat"></use></svg><span>Đánh làng phụ</span></button>
+          <button class="tile" type="button" data-action="games"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#games"></use></svg><span>Clan Games</span></button>
+          <button class="tile" type="button" data-action="sail"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#boat"></use></svg><span>Sang làng phụ</span></button>
+          <button class="tile" type="button" data-action="info"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#info"></use></svg><span>Đọc làng</span></button>
+          <button class="tile" type="button" data-action="home"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#overview"></use></svg><span>Về làng</span></button>
+          <button class="tile" type="button" data-action="zoom"><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#zoom"></use></svg><span>Zoom out</span></button>
+          <span id="switches"></span>
+        </div>
+      </div>
+      <div class="control">
+        <div id="deck" class="deck" data-state="idle">
+          <div class="deck-text">
+            <h1 id="state-title">Đang tải</h1>
+            <p id="state-reason" class="reason" role="alert" hidden></p>
+            <p id="state-detail"></p>
+          </div>
+          <div class="deck-buttons">
+            <button id="btn-start" class="key gold" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#play"></use></svg><span>Bắt đầu</span></button>
+            <button id="btn-pause" class="key" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#pause"></use></svg><span>Tạm dừng</span></button>
+            <button id="btn-end" class="key stop" type="button" disabled><svg class="icon" aria-hidden="true"><use href="/static/icons.svg#stop"></use></svg><span>Kết thúc</span></button>
+          </div>
+        </div>
+        <fieldset class="quick"><legend id="quick-title">Bot sẽ làm gì</legend><div id="quick"></div></fieldset>
+      </div>
+    </div>
+    <h2>Đang diễn ra</h2>
+    <ol id="live-log" class="log" role="log" tabindex="0" aria-label="Nhật ký trực tiếp"></ol>
+  </section>
+
+  <section id="tab-general" role="tabpanel" aria-label="Chung" hidden>
+    <h1>Chung</h1>
+    <form><h2>Chỉ đánh làng có ít nhất</h2><div data-form="loot" class="fields"></div></form>
+    <form><h2>Nâng tường</h2><div data-form="wall" class="fields"></div></form>
+    <form><h2>Clan, quà và thống kê</h2><div data-form="misc" class="fields"></div></form>
+  </section>
+
+  <section id="tab-army" role="tabpanel" aria-label="Quân đội" hidden>
+    <h1>Quân đội</h1>
+    <form><h2>Tấn công</h2><div data-form="attack" class="fields"></div></form>
+    <form><h2>Huấn luyện</h2><div data-form="train" class="fields"></div></form>
+    <form><h2>Làng phụ</h2><div data-form="builder" class="fields"></div></form>
+  </section>
+
+  <section id="tab-villages" role="tabpanel" aria-label="Nhiều làng" hidden>
+    <h1>Nhiều làng</h1>
+    <form><h2>Cách chạy</h2><div data-form="multi" class="fields"></div></form>
+    <div class="head"><h2>Danh sách làng</h2><button id="add-village" class="plain" type="button">Thêm làng</button></div>
+    <p class="muted">Để chạy luân phiên, làng nào cũng cần tag và tên trong Supercell ID. Đổi tài khoản xong, bot so tag trong game với tag ở đây; không khớp thì bot dừng.</p>
+    <p class="muted">Muốn đánh nhiều làng cùng lúc thì bấm “Tạo BlueStacks riêng” ở làng đó. Bot sao chép BlueStacks đang có (khoảng 13 GB ổ đĩa mỗi bản), rồi mở đúng tài khoản. Trong lúc sao chép, mọi BlueStacks sẽ bị đóng.</p>
+    <p id="job" class="notice" role="status" hidden></p>
+    <ul id="villages" class="villages"></ul>
+  </section>
+
+  <section id="tab-games" role="tabpanel" aria-label="Clan Games" hidden>
+    <h1>Clan Games</h1>
+    <form><div data-form="games" class="fields"></div></form>
+    <form>
+      <h2>Loại nhiệm vụ được nhận</h2>
+      <p class="muted">Bot chỉ nhận những loại được chọn. Nhiệm vụ làng phụ cần bật thêm “Tự sang làng phụ” ở mục Quân đội.</p>
+      <div class="action-row"><p id="task-count"></p><button id="tasks-none" class="plain" type="button">Bỏ chọn hết</button></div>
+      <ul id="tasks" class="tasks"></ul>
+    </form>
+  </section>
+
+  <section id="tab-capital" role="tabpanel" aria-label="Thủ phủ Clan" hidden>
+    <h1>Thủ phủ Clan</h1>
+    <p id="capital-unverified" class="notice warn" hidden>Thủ phủ Clan chưa được kiểm chứng trên giao diện game hiện tại. Bot chỉ vào xem số lượt đánh rồi thoát ra, chưa đánh.</p>
+    <form><div data-form="capital" class="fields"></div></form>
+  </section>
+
+  <section id="tab-stats" role="tabpanel" aria-label="Thống kê" hidden>
+    <h1>Thống kê</h1>
+    <div class="filters" id="stat-filters">
+      <div class="presets" role="group" aria-label="Khoảng thời gian">
+        <button type="button" data-days="1">Hôm nay</button><button type="button" data-days="7">7 ngày</button><button type="button" data-days="30">30 ngày</button><button type="button" data-days="0">Tất cả</button>
+      </div>
+      <label>Từ <input id="stat-from" type="date"></label>
+      <label>Đến <input id="stat-to" type="date"></label>
+      <label>Làng <select id="stat-village"></select></label>
+      <label>Nơi đánh <select id="stat-place"><option value="home">Làng chính</option><option value="builder">Làng phụ</option></select></label>
+    </div>
+    <div id="dash">
+      <dl id="kpis" class="kpis"></dl>
+      <div class="charts">
+        <figure class="panel wide"><figcaption><h2 id="loot-title">Vàng và tiên dược cướp được</h2><p class="legend"><span class="gold">Vàng</span><span class="elixir" id="legend-elixir">Tiên dược</span></p></figcaption><div id="chart-loot" class="chart"></div></figure>
+        <figure class="panel"><figcaption><h2>Kết quả theo số sao</h2></figcaption><div id="chart-stars" class="stars"></div></figure>
+        <figure class="panel wide" id="panel-dark"><figcaption><h2>Hắc ám cướp được</h2></figcaption><div id="chart-dark" class="chart"></div></figure>
+        <figure class="panel"><figcaption><h2>Số trận đánh</h2></figcaption><div id="chart-attacks" class="chart"></div></figure>
+      </div>
+      <div id="brief" hidden>
+        <div class="brief-head"><h2>Làng phụ</h2><button id="brief-more" class="plain" type="button">Xem chi tiết làng phụ</button></div>
+        <dl id="brief-kpis" class="kpis"></dl>
+      </div>
+      <h2>Theo làng</h2>
+      <div class="scroll" tabindex="0" role="region" aria-label="Thống kê theo làng"><table id="stats-villages"></table></div>
+      <h2>Từng trận</h2>
+      <div class="scroll long" tabindex="0" role="region" aria-label="Từng trận đánh"><table id="stats-battles"></table></div>
+      <h2 id="stats-time-title">Theo ngày</h2>
+      <div class="scroll long" tabindex="0" role="region" aria-labelledby="stats-time-title"><table id="stats-time"></table></div>
+      <h2>Phiên chạy</h2>
+      <div class="scroll long" tabindex="0" role="region" aria-label="Thống kê theo phiên"><table id="stats-sessions"></table></div>
+    </div>
+  </section>
+
+  <section id="tab-logs" role="tabpanel" aria-label="Nhật ký" hidden>
+    <h1>Nhật ký</h1>
+    <div class="filters">
+      <label>Mức <select id="log-level"><option value="">Tất cả</option><option value="warning">Cảnh báo và lỗi</option><option value="error">Chỉ lỗi</option></select></label>
+      <label class="grow">Tìm <input id="log-search" type="search" autocomplete="off"></label>
+    </div>
+    <ol id="full-log" class="log tall" tabindex="0" aria-label="Toàn bộ nhật ký"></ol>
+    <h2>Ảnh lúc bot dừng</h2>
+    <ul id="debug" class="shots"></ul>
+  </section>
+
+  <section id="tab-settings" role="tabpanel" aria-label="Cài đặt" hidden>
+    <h1>Cài đặt</h1>
+    <form><h2>Giả lập</h2><div data-form="device" class="fields"></div></form>
+    <div class="action-row"><button id="check-connection" class="plain" type="button">Kiểm tra kết nối</button><p id="connection-result" aria-live="polite"></p></div>
+    <form><h2>Nhịp chạy</h2><div data-form="pace" class="fields"></div></form>
+    <form><h2>Phiên bản</h2><div data-form="update" class="fields"></div></form>
+    <div class="action-row"><button id="update-check" class="plain" type="button">Kiểm tra bản mới</button><p id="update-state" aria-live="polite"></p></div>
+    <form id="import-form">
+      <h2>Nhập từ ứng dụng cũ</h2>
+      <p class="muted">Đọc cài đặt và các làng trong thư mục Simplicity. Ứng dụng cũ không bị thay đổi.</p>
+      <div class="action-row"><label for="import-folder">Thư mục</label><input id="import-folder" class="wide" autocomplete="off" spellcheck="false" placeholder="D:\Simplicity v3.50.0" required><button class="plain" type="submit">Nhập cài đặt</button></div>
+      <p id="import-result" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<div id="savebar" class="savebar" role="region" aria-label="Thay đổi chưa lưu" hidden>
+  <p id="save-text" aria-live="polite"></p>
+  <button id="discard" class="plain" type="button">Bỏ thay đổi</button>
+  <button id="save" class="key gold small" type="button">Lưu thay đổi</button>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<dialog id="viewer" aria-label="Ảnh gỡ lỗi"><img id="viewer-img" alt=""><div class="head"><p id="viewer-name"></p><button id="viewer-close" class="plain" type="button">Đóng</button></div></dialog>
+</body>
+</html>
